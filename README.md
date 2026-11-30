@@ -1,6 +1,6 @@
 # Interactive Panoptic Quality Playground
 
-Run the [interactive playground](https://koflerlab.github.io/Interactive-Panoptic-Quality/).
+Run the [interactive playground](https://koflerlab.github.io/Interactive-Panoptic-Quality/?refs=0.238%2C0.401%2C0.092%3B0.731%2C0.421%2C0.117%3B0.485%2C0.416%2C0.075&preds=0.234%2C0.542%2C0.092%3B0.728%2C0.456%2C0.108%3B0.488%2C0.481%2C0.073&matcher=greedy&mode=scene&sap=0&autc=1&asq=0&arq=0).
 
 Interactive demo of the **Area Under Threshold Curve (AUTC)** metric from [panoptica](https://github.com/BrainLesion/panoptica). Drag prediction circles over reference segmentations (or use the global offset slider) and watch the Panoptic Quality vs IoU-threshold curve — and the AUTC number — update live.
 
